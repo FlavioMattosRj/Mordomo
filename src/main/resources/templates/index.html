@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alo Mundo - Mordomo</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+<main class="page-shell">
+    <section class="hero" aria-labelledby="title">
+        <p class="eyebrow">Mordomo</p>
+        <h1 id="title">Alo Mundo</h1>
+        <p class="subtitle">Hoje e agora, direto do seu navegador.</p>
+    </section>
+
+    <section class="dashboard" aria-label="Resumo atual">
+        <article class="panel">
+            <span class="label">Data</span>
+            <strong id="date">--</strong>
+        </article>
+        <article class="panel">
+            <span class="label">Hora</span>
+            <strong id="time">--:--:--</strong>
+        </article>
+        <article class="panel weather-panel">
+            <span class="label">Clima local</span>
+            <strong id="weather-main">Buscando localizacao...</strong>
+            <span id="weather-detail" class="detail">Permita o acesso a localizacao para ver o clima atual.</span>
+        </article>
+    </section>
+</main>
+</body>
+</html>
